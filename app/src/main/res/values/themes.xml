@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+
+        <!-- Customize your theme here. You can override attributes like colors, fonts, and shapes. -->
+        <!-- For example:
+        <item name="colorPrimary">@color/my_primary_color</item>
+        <item name="colorPrimaryVariant">@color/my_primary_variant_color</item>
+        <item name="colorOnPrimary">@color/my_on_primary_color</item>
+        -->
+
+</resources>
